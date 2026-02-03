@@ -1,0 +1,54 @@
+{
+  "Global": {
+    "By Product Type": {
+      "Instruments/Analyzers": {
+        "Clinical Laboratory Analyzers": {},
+        "Point-of-Care (POC) Testing Analyzers": {}
+      }
+    },
+    "By Technology": {},
+    "By Test Type": {},
+    "By Application": {},
+    "By End User": {
+      "Point-of-Care Settings": {
+        "Clinics & Physician Offices": {},
+        "Ambulatory Surgical Centers": {},
+        "Home Care Settings": {}
+      }
+    },
+    "By Region": {
+      "North America": {
+        "U.S.": {},
+        "Canada": {}
+      },
+      "Europe": {
+        "Germany": {},
+        "U.K.": {},
+        "France": {},
+        "Italy": {},
+        "Spain": {},
+        "Rest of Europe": {}
+      },
+      "Asia Pacific": {
+        "China": {},
+        "Japan": {},
+        "India": {},
+        "South Korea": {},
+        "Australia": {},
+        "Rest of Asia Pacific": {}
+      },
+      "Latin America": {
+        "Brazil": {},
+        "Mexico": {},
+        "Argentina": {},
+        "Rest of Latin America": {}
+      },
+      "Middle East & Africa": {
+        "GCC Countries": {},
+        "South Africa": {},
+        "Israel": {},
+        "Rest of Middle East & Africa": {}
+      }
+    }
+  }
+}
