@@ -615,7 +615,7 @@ export default function DashboardPage() {
                     {isChartVisible('customer-intelligence-database') && (
                       <div className="border-b pb-8">
                         <h3 className="text-lg font-semibold text-black mb-4">👤 Customer Intelligence Database</h3>
-                        <CustomerIntelligenceDatabase
+                        <CustomerIntelligenceDatabaseWithTabs
                           title="Customer Intelligence Database"
                           height={600}
                         />
