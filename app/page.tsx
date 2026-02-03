@@ -14,7 +14,7 @@ import { D3BubbleChartIndependent } from '@/components/charts/D3BubbleChartIndep
 import { CompetitiveIntelligence } from '@/components/charts/CompetitiveIntelligence'
 import CustomerIntelligenceHeatmap from '@/components/charts/CustomerIntelligenceHeatmap'
 import DistributorsIntelligence from '@/components/charts/DistributorsIntelligenceTable'
-import CustomerIntelligenceDatabase from '@/components/charts/CustomerIntelligenceDatabase'
+import CustomerIntelligenceDatabaseWithTabs from '@/components/charts/CustomerIntelligenceDatabaseWithTabs'
 import { InsightsPanel } from '@/components/InsightsPanel'
 import { FilterPresets } from '@/components/filters/FilterPresets'
 import { ChartGroupSelector } from '@/components/filters/ChartGroupSelector'
@@ -516,7 +516,7 @@ export default function DashboardPage() {
 
                     {activeTab === 'customer-intelligence-database' && (
                       <div id="customer-intelligence-database-chart">
-                        <CustomerIntelligenceDatabase
+                        <CustomerIntelligenceDatabaseWithTabs
                           title="Customer Intelligence Database"
                           height={600}
                         />
